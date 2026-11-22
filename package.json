@@ -1,0 +1,1 @@
+{"name":"quran-reader","version":"1.0.0","private":true,"type":"module","description":"Arabic Quran reader with Al-Muyassar tafsir and Minshawi and Husary recitations","scripts":{"build":"node build.mjs"},"devDependencies":{"esbuild":"0.25.5"}}

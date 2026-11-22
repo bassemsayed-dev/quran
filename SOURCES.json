@@ -1,0 +1,14 @@
+{
+  "snapshotDate": "2026-11-22 (tafsir)",
+  "surahCount": 114,
+  "ayahCount": 6236,
+  "datasetSha256": "067ca6fa9875ce659aa9c4aaa73c26b133d9202450051e3249fac93754c5e220",
+  "textSource": "https://api.alquran.cloud/v1/quran/quran-uthmani",
+  "tafsirSource": "https://huggingface.co/datasets/tafsircenter/tafsir-mcp-data (table tafsir_moyassar, quran.db), Tafsir Center for Quranic Studies, CC BY 4.0",
+  "audioMetadataSources": [
+    "https://api.alquran.cloud/v1/quran/ar.minshawi",
+    "https://api.alquran.cloud/v1/quran/ar.husary"
+  ],
+  "tafsirLicense": "CC BY 4.0, attribution: Tafsir Center for Quranic Studies (https://tafsir.net)",
+  "tafsirTextAuthor": "King Fahd Glorious Quran Printing Complex"
+}
