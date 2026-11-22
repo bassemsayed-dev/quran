@@ -1,0 +1,12 @@
+/* Small, static warm lights in the decorative header, away from the verses. */
+
+/* Small, static warm lights stay in the decorative header, away from the verses. */
+.qr-hero .qr-string-lights{position:absolute;inset:0 0 auto;height:84px;z-index:0;pointer-events:none;overflow:visible}
+.qr-string-lights svg{display:block;width:100%;height:100%;overflow:visible}
+.qr-string-lights path{fill:none;stroke:#d6b968;stroke-width:.8;opacity:.46}
+.qr-string-lights line{stroke:#c6a968;stroke-width:1;opacity:.65}
+.qr-string-lights circle{fill:#fff0b9;stroke:#e4b954;stroke-width:.7;filter:drop-shadow(0 0 3px #ffcf67) drop-shadow(0 0 8px #ffce6880)}
+.qr-string-lights .qr-bulb-soft{opacity:.65}
+.qr-app[data-theme='light'] .qr-string-lights circle{fill:#fff7dc;stroke:#c4993d;filter:drop-shadow(0 0 3px #e8b74b) drop-shadow(0 0 7px #d3a64466)}
+.qr-app[data-theme='light'] .qr-string-lights path{stroke:#aa853c;opacity:.4}
+@media(max-width:767px){.qr-hero .qr-string-lights{height:58px}}

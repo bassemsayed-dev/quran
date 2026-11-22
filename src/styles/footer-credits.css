@@ -1,0 +1,3 @@
+/* Footer credits use a Latin UI font; the dedication keeps its own calligraphy. */
+
+.qr-footer[lang='en']{font-family:var(--ds-font-text,Arial,sans-serif);font-size:13px;line-height:1.8;text-align:start}.qr-footer[lang='en'] h2{font-family:inherit;font-size:17px;font-weight:600}.qr-author{border-top:1px solid #d9ceb5;padding-top:15px!important;margin-top:18px!important;font-weight:600;font-size:14px;color:#12392f}.qr-app[data-theme='dark'] .qr-author{border-top-color:#586046;color:#e5d29e}

@@ -8,8 +8,8 @@ This is a free, non-commercial project. It has no ads, tracking or monetization.
 - The Uthmani Quran text and the data feed come from Al Quran Cloud (https://alquran.cloud, credits at https://alquran.cloud/credits).
 - Recitation audio is streamed from the providers named in the README. Recordings remain the property of the reciters and providers. No audio files are stored in this repository.
 
-The files `source/quran.json` and the Quran and tafsir text inside `assets/` follow their own licenses above and are excluded from any code license. No license is granted over them by this repository.
+The files `src/data/quran.json` and the Quran and tafsir text inside `dist/` follow their own licenses above and are excluded from any code license. No license is granted over them by this repository.
 
 ## Code, design and fonts
 
-Site code and decorative artwork were written for this project. React is MIT-licensed (`vendor/REACT-LICENSE.txt`). Bundled fonts (Noto Naskh Arabic, Amiri) are under the SIL Open Font License; see `source/fonts/`.
+Site code and decorative artwork were written for this project. React is MIT-licensed (`vendor/REACT-LICENSE.txt`). Bundled fonts (Noto Naskh Arabic, Amiri) are under the SIL Open Font License; see `src/assets/fonts/`.

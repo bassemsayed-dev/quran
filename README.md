@@ -2,7 +2,7 @@
 
 Built by [Bassem Sayed](https://www.linkedin.com/in/bassem-sayed-05115a11b/).
 
-The footer currently links to Bassem's LinkedIn profile. Once his GitHub profile exists, change the author-credit link in `source/QuranReader.tsx` to that verified GitHub profile URL and rebuild. Do not guess the future username or URL.
+The footer currently links to Bassem's LinkedIn profile. Once his GitHub profile exists, change the author-credit link in `src/components/Footer.tsx` to that verified GitHub profile URL and rebuild. Do not guess the future username or URL.
 
 An Arabic-first Quran website with the Uthmani text, Al-Tafsir Al-Muyassar, and verse-by-verse recitations by Muhammad Siddiq Al-Minshawi and Mahmoud Khalil Al-Husary.
 
@@ -32,7 +32,7 @@ The Quran text and tafsir are bundled with the site. Once the page is loaded, br
 - esbuild for optional rebuilds.
 - No backend, database, API keys, paid APIs, analytics, or ad service.
 
-The prepared `index.html`, `assets/`, and `vendor/` files are ready to publish. You do not need to install Node.js or run a build to deploy this package as supplied.
+The prepared `index.html`, `dist/`, and `vendor/` files are ready to publish. You do not need to install Node.js or run a build to deploy this package as supplied.
 
 ## Sources and handling
 
@@ -93,7 +93,7 @@ npm install
 npm run build
 ```
 
-Edit the files under `source/`. The build replaces `assets/`; keep `index.html` and `vendor/` with it. Upload the changed files to the publishing branch.
+Edit the files under `src/`. The build replaces `dist/`; keep `index.html` and `vendor/` with it. Upload the changed files to the publishing branch.
 
 For a local preview, serve the folder over HTTP, for example:
 
@@ -106,13 +106,16 @@ Open the local server address in your browser. Do not test the app by double-cli
 ## Project layout
 
 - `index.html`: entry page and metadata.
-- `assets/`: prebuilt application, CSS, and font files.
+- `dist/`: generated build output (application, CSS, and font files). Do not edit by hand; run `npm run build`.
 - `vendor/`: local React and ReactDOM production files and their MIT license.
-- `source/QuranReader.tsx`: Arabic reader, controls, audio, themes, and credits.
-- `source/quran.json`: the source-derived Quran, tafsir, and audio links.
-- `source/style.css`: responsive day and night designs.
-- `source/photos/`: decorative geometric artwork, lanterns, and crescent.
-- `source/fonts/`: Noto Naskh Arabic and Amiri, with their SIL Open Font License texts.
+- `src/main.tsx`: standalone entry point; mounts the reader and loads the styles.
+- `src/components/`: the UI, one component per file: `QuranReader` (composition and state), `Hero` and `StringLights` (decorative banner), `ThemeBar` (day/night switch), `SurahIndex` (searchable surah list), `Controls` (reciters, playback, jump, font size), `Ayah` (one ayah with tafsir), and `Footer` (credits and dedication).
+- `src/hooks/`: `useTheme` (day/night state and persistence) and `useRecitation` (verse-by-verse audio playback).
+- `src/lib/`: shared helpers: `arabic` (digits, search and label normalization), `reciters`, and the `types` for the data.
+- `src/data/quran.json`: the source-derived Quran, tafsir, and audio links.
+- `src/styles/`: the responsive day and night designs, split by concern. Import order in `src/main.tsx` preserves the cascade; append new rules, do not reorder.
+- `src/assets/images/`: decorative geometric artwork, lanterns, and crescent.
+- `src/assets/fonts/`: Noto Naskh Arabic and Amiri, with their SIL Open Font License texts.
 - `build.mjs`, `package.json`: optional build tooling.
 
 The decorative artwork contains no Quranic text and stays separate from the ayah text. The Quran text, tafsir, and source attributions are not covered by a blanket project ownership claim. React is MIT-licensed; the bundled fonts have their own OFL notices.

@@ -1,0 +1,20 @@
+/* Ornamental gold frame for the dedication. */
+
+
+.qr-app .qr-footer .qr-dedication{font-family:QuranNaskh,"Traditional Arabic",serif;font-size:23px;line-height:2;text-align:center;color:var(--qr-green,#164534);margin:24px 0 16px;padding:18px 12px;border-block:1px solid var(--ds-hairline,#eae9ea)}.qr-app[data-theme="dark"] .qr-footer .qr-dedication{color:#dfcea1}
+
+@font-face{font-family:DedicationAmiri;src:url('../assets/fonts/Amiri.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+.qr-app .qr-dedication-frame{position:relative;margin:28px 0 20px;padding:25px 22px;border:1px solid #b99c59;outline:1px solid #d8c89e;outline-offset:-7px;background:linear-gradient(135deg,rgba(181,144,64,.07),transparent 35%,rgba(181,144,64,.06));border-radius:20px 3px 20px 3px;color:#9b7938}
+.qr-app .qr-dedication-frame::before,.qr-app .qr-dedication-frame::after{content:'';position:absolute;width:13px;height:13px;border:1px solid currentColor;background:#f7f1de;transform:rotate(45deg);top:-7px;left:calc(50% - 7px)}
+.qr-app .qr-dedication-frame::after{top:auto;bottom:-7px}
+.qr-app .qr-footer .qr-dedication{font-family:DedicationAmiri,'Traditional Arabic',serif;font-size:clamp(27px,3vw,33px);line-height:2.05;font-weight:400;margin:10px 0;padding:6px 0;border:0;color:#174b3b;text-align:center;text-wrap:balance}
+.qr-app .qr-dedication-ornament{display:flex;align-items:center;justify-content:center;gap:9px;height:16px;max-width:220px;margin:auto}
+.qr-app .qr-dedication-ornament i{height:1px;flex:1;background:linear-gradient(90deg,transparent,currentColor)}
+.qr-app .qr-dedication-ornament i:last-child{transform:rotate(180deg)}
+.qr-app .qr-dedication-ornament b{display:block;width:8px;height:8px;border:1px solid currentColor;transform:rotate(45deg);position:relative}
+.qr-app .qr-dedication-ornament b::after{content:'';position:absolute;inset:2px;background:currentColor}
+.qr-app[data-theme='dark'] .qr-dedication-frame{border-color:#b99c59;outline-color:#526047;background:linear-gradient(135deg,rgba(201,174,112,.07),transparent 40%,rgba(201,174,112,.05));color:#bfa265}
+.qr-app[data-theme='dark'] .qr-dedication-frame::before,.qr-app[data-theme='dark'] .qr-dedication-frame::after{background:#14281f}
+.qr-app[data-theme='dark'] .qr-footer .qr-dedication{color:#e4d4aa}
+@media(max-width:400px){.qr-app .qr-dedication-frame{padding:22px 15px}.qr-app .qr-footer .qr-dedication{font-size:27px;line-height:2.1}}
+
