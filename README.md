@@ -1,6 +1,6 @@
 # Quran Reader
 
-Built by [Bassem Sayed](https://www.linkedin.com/in/bassem-sayed-05115a11b/).
+Developed by [Bassem Sayed](https://www.linkedin.com/in/bassem-sayed-05115a11b/).
 
 The footer currently links to Bassem's LinkedIn profile. Once his GitHub profile exists, change the author-credit link in `src/components/Footer.tsx` to that verified GitHub profile URL and rebuild. Do not guess the future username or URL.
 
