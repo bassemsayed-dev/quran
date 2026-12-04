@@ -48,4 +48,4 @@ The tafsir is used unchanged under CC BY 4.0, with attribution in the README, NO
 
 ## What's next
 
-Offline support, and highlighting the verse as it's recited. Same approach as before: small steps, edge cases checked against the real data, and decisions I can explain.
+Offline support. Following the verse as it's recited is already in: the page scrolls to the ayah being played and highlights it softly. Same approach as before: small steps, edge cases checked against the real data, and decisions I can explain.
