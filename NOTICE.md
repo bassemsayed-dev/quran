@@ -1,6 +1,6 @@
 # Notice and content licensing
 
-This is a free, non-commercial project. It has no ads, tracking or monetization.
+This is a free, non-commercial project. It has no ads or monetization. Visits are counted anonymously with GoatCounter (https://www.goatcounter.com): no cookies, no personal data.
 
 ## Quran text and tafsir (not covered by any project license)
 

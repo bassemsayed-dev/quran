@@ -31,7 +31,7 @@ The Quran text and tafsir are bundled with the site. Once the page is loaded, br
 - TypeScript/TSX source, compiled to static JavaScript.
 - CSS, with no UI framework or external stylesheet service.
 - esbuild for optional rebuilds.
-- No backend, database, API keys, paid APIs, analytics, or ad service.
+- No backend, database, API keys, paid APIs, or ad service. Visits are counted anonymously with GoatCounter (no cookies, no personal data).
 
 The prepared `index.html`, `dist/`, and `vendor/` files are ready to publish. You do not need to install Node.js or run a build to deploy this package as supplied.
 
