@@ -10,6 +10,7 @@ import {Footer} from './Footer';
 import {Hero} from './Hero';
 import {SurahIndex} from './SurahIndex';
 import {ThemeBar} from './ThemeBar';
+import {TopDedication} from './TopDedication';
 
 // Re-exported for the hosted preview, which reuses this label normalization.
 export {displayName} from '../lib/arabic';
@@ -77,6 +78,7 @@ export function QuranReader({hosted = false, theme: hostedTheme = 'light', onThe
   return (
     <div className="qr-app" data-hosted={hosted ? 'true' : 'false'} data-theme={theme} lang="ar" dir="rtl">
       <Hero theme={theme} />
+      <TopDedication />
       <ThemeBar theme={theme} themeReady={themeReady} onChangeTheme={changeTheme} notice={themeMessage || storageMessage} />
       <div className="qr-layout">
         <SurahIndex surahs={visible} total={surahs.length} query={query} selected={surah} onQueryChange={setQuery} onSelect={select} />

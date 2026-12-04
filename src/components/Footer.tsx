@@ -37,7 +37,7 @@ export function Footer({hosted}: {hosted: boolean}) {
         . Audio requires an internet connection.
       </p>
       <p className="qr-fine">No ads or tracking. Quran text snapshot: 21 November 2026. Tafsir edition: 22 November 2026.</p>
-      <div className="qr-dedication-frame">
+      <div className="qr-dedication-frame" id="dedications">
         <span className="qr-dedication-ornament" aria-hidden="true">
           <i></i>
           <b></b>
