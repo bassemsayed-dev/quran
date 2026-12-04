@@ -17,10 +17,11 @@ An Arabic-first Quran website with the Uthmani text, Al-Tafsir Al-Muyassar, and 
 - Switch reciters without changing the selected ayah.
 - Jump to an ayah using Arabic or Western digits. Invalid input shows the selected surah's valid range and is announced to assistive technology.
 - Adjust the Quran reading font size.
-- Switch between an ivory-and-gold day theme and a deep-green night theme.
+- Switch between a white day theme (with gold and green accents) and a deep-green night theme.
 - Remember the theme on the same browser using local storage. If storage is unavailable, the switch still works for the current visit and shows a notice.
 - Use a responsive layout with locally bundled Arabic fonts.
-- Read a calligraphic Arabic dedication in an ornamental gold frame, with small static warm string lights in the decorative header.
+- Read a one-line dedication under the header, and two Arabic dedications in gold frames in the footer: one for Mostafa Elrayes and one for Mrs. Hala Mostafa Elrayes. The header also has small static warm string lights.
+- Follow the recitation on screen. While audio plays, the page scrolls to the ayah being recited and gives it a soft, see-through gold highlight. With reduced motion turned on, it jumps instead of scrolling.
 
 The Quran text and tafsir are bundled with the site. Once the page is loaded, browsing those texts does not depend on the source API staying online. This is not an installable offline app: a fresh visit or reload still needs the site files unless the browser has cached them. Audio always needs internet access.
 
