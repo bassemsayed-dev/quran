@@ -52,6 +52,21 @@ export function Footer({hosted}: {hosted: boolean}) {
           <i></i>
         </span>
       </div>
+      <div className="qr-dedication-frame">
+        <span className="qr-dedication-ornament" aria-hidden="true">
+          <i></i>
+          <b></b>
+          <i></i>
+        </span>
+        <p className="qr-dedication" lang="ar" dir="rtl">
+          خالصًا لوجه الله تعالى وصدقة جارية لروح السيدة/ هالة مصطفى الريس .
+        </p>
+        <span className="qr-dedication-ornament" aria-hidden="true">
+          <i></i>
+          <b></b>
+          <i></i>
+        </span>
+      </div>
       <p className="qr-author">
         Built by{' '}
         <a href="https://www.linkedin.com/in/bassem-sayed-05115a11b/" target="_blank" rel="noopener noreferrer">
