@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {useEffect, useRef} from 'react';
 import {digits} from '../lib/arabic';
 import type {Ayah as AyahData} from '../lib/types';
 
@@ -18,8 +18,18 @@ interface AyahProps {
 
 /** One ayah with its playback and tafsir controls. */
 export function Ayah({ayah: a, basmala, active, playing, canResume, tafsirOpen, font, onTogglePlay, onToggleTafsir}: AyahProps) {
+  const ref = useRef<HTMLElement>(null);
+  const following = active && playing;
+
+  // Keep the ayah being recited in view as playback moves from one ayah to the next.
+  useEffect(() => {
+    if (!following) return;
+    const calm = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    ref.current?.scrollIntoView({behavior: calm ? 'auto' : 'smooth', block: 'center'});
+  }, [following]);
+
   return (
-    <article id={'ayah-' + a.n} className={'qr-ayah ' + (active ? 'qr-ayah-active' : '')}>
+    <article ref={ref} id={'ayah-' + a.n} className={'qr-ayah ' + (active ? 'qr-ayah-active' : '')}>
       <div className="qr-ayah-top">
         <span className="qr-verse-num">{digits(a.n)}</span>
         <div className="qr-ayah-actions">
