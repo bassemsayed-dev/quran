@@ -18,3 +18,13 @@
 .qr-app[data-theme='dark'] .qr-footer .qr-dedication{color:#e4d4aa}
 @media(max-width:400px){.qr-app .qr-dedication-frame{padding:22px 15px}.qr-app .qr-footer .qr-dedication{font-size:27px;line-height:2.1}}
 
+
+/* Short top-of-page note pointing to the dedications in the footer. */
+.qr-app .qr-top-dedication{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 10px;margin:0 0 18px;padding:11px 18px;border:1px solid #d8c89e;border-radius:10px;background:linear-gradient(135deg,rgba(181,144,64,.08),transparent 45%,rgba(181,144,64,.06));color:#174b3b;font-family:DedicationAmiri,'Traditional Arabic',serif;font-size:clamp(17px,1.6vw,20px);line-height:1.75;text-align:center}
+.qr-app .qr-top-dedication-mark{color:#b38c46;font-size:12px;line-height:1}
+.qr-app .qr-top-dedication a{color:#8a6a2f;text-decoration:underline;text-underline-offset:4px}
+.qr-app #dedications{scroll-margin-top:16px}
+.qr-app[data-theme='dark'] .qr-top-dedication{color:#e4d4aa;border-color:#b99c59;background:linear-gradient(135deg,rgba(201,174,112,.09),transparent 45%,rgba(201,174,112,.06))}
+.qr-app[data-theme='dark'] .qr-top-dedication-mark{color:#c9ae70}
+.qr-app[data-theme='dark'] .qr-top-dedication a{color:#d9bd7c}
+@media(max-width:767px){.qr-app .qr-top-dedication{margin-bottom:16px;padding:9px 12px;font-size:16px;gap:4px 8px}.qr-app .qr-top-dedication-mark{display:none}}
