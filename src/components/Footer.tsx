@@ -68,7 +68,7 @@ export function Footer({hosted}: {hosted: boolean}) {
         </span>
       </div>
       <p className="qr-author">
-        Built by{' '}
+        Developed by{' '}
         <a href="https://www.linkedin.com/in/bassem-sayed-05115a11b/" target="_blank" rel="noopener noreferrer">
           Bassem Sayed
         </a>
